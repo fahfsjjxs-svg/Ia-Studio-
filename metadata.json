@@ -1,0 +1,6 @@
+{
+  "name": "Studio 3D & GameDev AI",
+  "description": "Plataforma Android com Tema Escuro para Foto para 3D com Rigging (Tripo3D), gerador de scripts Roblox/RuStudio Luau e Blender bpy via Gemini, e servidor Python FastAPI + MCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

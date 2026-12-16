@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Studio 3D &amp; GameDev AI</string>
+    <string name="tab_foto_3d">Foto → 3D</string>
+    <string name="tab_scripts_ui">Scripts &amp; UI</string>
+    <string name="tab_api_mcp">API &amp; MCP</string>
+    <string name="copied_to_clipboard">Código copiado para a área de transferência</string>
+</resources>
